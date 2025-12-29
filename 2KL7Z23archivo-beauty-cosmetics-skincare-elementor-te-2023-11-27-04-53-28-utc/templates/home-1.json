@@ -1,0 +1,1103 @@
+{
+    "version": "0.4",
+    "title": "Home 1",
+    "type": "section",
+    "metadata": {
+        "template_type": "single-home",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "58b88b95",
+            "settings": {
+                "eael_parallax_layers_list": [],
+                "padding": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "0",
+                    "bottom": "4",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "10",
+                    "bottom": "60",
+                    "left": "10",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "10",
+                    "bottom": "40",
+                    "left": "10",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "5e0d8929",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "74a40f31",
+                            "settings": {
+                                "title": "Fresh and Natural Skincare For Best Result",
+                                "header_size": "h1",
+                                "_margin": {
+                                    "unit": "em",
+                                    "top": "0",
+                                    "right": "15",
+                                    "bottom": "-8",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin_tablet": {
+                                    "unit": "em",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "-5",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin_mobile": {
+                                    "unit": "em",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_z_index": 1
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2e673d33",
+                            "settings": {
+                                "eael_parallax_layers_list": [],
+                                "structure": "20",
+                                "layout": "full_width",
+                                "gap": "no"
+                            },
+                            "elements": [
+                                {
+                                    "id": "7ff9f331",
+                                    "settings": {
+                                        "_column_size": 50,
+                                        "_inline_size": 40,
+                                        "content_position": "center",
+                                        "background_hover_transition": {
+                                            "unit": "px",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_inline_size_mobile": 50,
+                                        "margin_mobile": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "22",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5e6120ea",
+                                            "settings": {
+                                                "image": {
+                                                    "id": 34,
+                                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/eco-friendly-zero-waste-face-care-accessories-in-a-linen-reusable-bag-top-view.jpg"
+                                                },
+                                                "image_size": "full",
+                                                "width": {
+                                                    "unit": "px",
+                                                    "size": 300,
+                                                    "sizes": []
+                                                },
+                                                "eael_tooltip_section_content": "I am a tooltip",
+                                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                                "_animation": "fadeInUp",
+                                                "animation_duration": "slow",
+                                                "_animation_delay": 300,
+                                                "width_mobile": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "align": "left",
+                                                "width_tablet": {
+                                                    "unit": "px",
+                                                    "size": 248,
+                                                    "sizes": []
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "image",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "75357edb",
+                                    "settings": {
+                                        "_column_size": 50,
+                                        "_inline_size": 60,
+                                        "margin_mobile": {
+                                            "unit": "px",
+                                            "top": "20",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_inline_size_mobile": 50
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "10765046",
+                                            "settings": {
+                                                "image": {
+                                                    "id": 36,
+                                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/serum-with-herbal-extracts-for-skincare-flat-lay-minimalism.jpg"
+                                                },
+                                                "image_size": "full",
+                                                "align": "right",
+                                                "_margin": {
+                                                    "unit": "%",
+                                                    "top": "-10",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "eael_tooltip_section_content": "I am a tooltip",
+                                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                                "align_mobile": "center",
+                                                "_margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "animation_duration": "slow",
+                                                "_animation_delay": 600
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "image",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "6bd61884",
+            "settings": {
+                "gap": "wide",
+                "padding": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "0",
+                    "bottom": "4",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                }
+            },
+            "elements": [
+                {
+                    "id": "1fbd6cb0",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "d770194",
+                            "settings": {
+                                "title": "Designed to deeply nourish, balance, revitalize, and cultivate vibrancy in all skin types \u2014 each product is created from a research-based blend of transformative, nutrient-dense ingredients. Always sustainably-sourced, genderless, multi-functional, and intentional in philosophy and design.",
+                                "typography_line_height": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "header_size": "h4",
+                                "typography_line_height_tablet": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "typography_line_height_mobile": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "722e75d",
+            "settings": {
+                "layout": "full_width",
+                "gap": "no",
+                "structure": "30",
+                "margin": {
+                    "unit": "%",
+                    "top": "3",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "_title": "SPA - Services",
+                "margin_mobile": {
+                    "unit": "%",
+                    "top": "8",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "4adae1f6",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "space_between_widgets": 45,
+                        "space_between_widgets_tablet": 25
+                    },
+                    "elements": [
+                        {
+                            "id": "5a427d04",
+                            "settings": {
+                                "skin": "cover",
+                                "bg_image": {
+                                    "id": 104,
+                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/make-up.jpg",
+                                    "alt": "Make up",
+                                    "source": "library"
+                                },
+                                "bg_image_size": "full",
+                                "title": "Makeup",
+                                "description": "",
+                                "title_tag": "h3",
+                                "button": "",
+                                "min-height": {
+                                    "unit": "px",
+                                    "size": 470,
+                                    "sizes": []
+                                },
+                                "vertical_position": "middle",
+                                "title_spacing": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "content_animation": "shrink",
+                                "min-height_tablet": {
+                                    "unit": "px",
+                                    "size": 265,
+                                    "sizes": []
+                                },
+                                "transformation": "",
+                                "graphic_image": {
+                                    "id": "",
+                                    "url": ""
+                                },
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=d944c52"
+                                },
+                                "graphic_element": "image",
+                                "graphic_image_size": "full"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "call-to-action",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "7f204be1",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "space_between_widgets": 45,
+                        "space_between_widgets_tablet": 25,
+                        "margin_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "4d1c3bdf",
+                            "settings": {
+                                "skin": "cover",
+                                "bg_image": {
+                                    "id": 103,
+                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/top-view-of-skin-and-body-care-treatment-products-face-brush-comb-essential-oil-sponges.jpg",
+                                    "alt": "Top view of skin and body care treatment products. Face brush, comb, essential oil, sponges",
+                                    "source": "library"
+                                },
+                                "bg_image_size": "full",
+                                "title": "Skincare",
+                                "description": "",
+                                "title_tag": "h3",
+                                "button": "",
+                                "min-height": {
+                                    "unit": "px",
+                                    "size": 470,
+                                    "sizes": []
+                                },
+                                "vertical_position": "middle",
+                                "title_spacing": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "content_animation": "shrink",
+                                "min-height_tablet": {
+                                    "unit": "px",
+                                    "size": 265,
+                                    "sizes": []
+                                },
+                                "transformation": "",
+                                "graphic_image": {
+                                    "id": "",
+                                    "url": ""
+                                },
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=d944c52"
+                                },
+                                "graphic_element": "image"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "call-to-action",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "25282b95",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "space_between_widgets": 45,
+                        "space_between_widgets_tablet": 25,
+                        "margin_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "40d2da91",
+                            "settings": {
+                                "skin": "cover",
+                                "bg_image": {
+                                    "id": 112,
+                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/female-hands-with-moisturizing-cream-beauty-and-skin-care.jpg",
+                                    "alt": "Female hands with moisturizing cream. Beauty and skin care",
+                                    "source": "library"
+                                },
+                                "bg_image_size": "full",
+                                "title": "Body Lotion",
+                                "description": "",
+                                "title_tag": "h3",
+                                "button": "",
+                                "min-height": {
+                                    "unit": "px",
+                                    "size": 470,
+                                    "sizes": []
+                                },
+                                "vertical_position": "middle",
+                                "title_spacing": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "content_animation": "shrink",
+                                "min-height_tablet": {
+                                    "unit": "px",
+                                    "size": 265,
+                                    "sizes": []
+                                },
+                                "transformation": "",
+                                "graphic_image": {
+                                    "id": "",
+                                    "url": ""
+                                },
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=d944c52"
+                                },
+                                "graphic_element": "image"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "call-to-action",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "7e5bfdb5",
+            "settings": {
+                "margin": {
+                    "unit": "px",
+                    "top": "",
+                    "right": 0,
+                    "bottom": "",
+                    "left": 0,
+                    "isLinked": true
+                },
+                "gap": "wide",
+                "padding": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "3",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                }
+            },
+            "elements": [
+                {
+                    "id": "7247fc10",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "14692793",
+                            "settings": {
+                                "columns_tablet": 4,
+                                "columns_mobile": 2,
+                                "rows": 1,
+                                "query_include": [],
+                                "query_include_term_ids": [],
+                                "align": "center",
+                                "image_border_radius": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "10",
+                                    "bottom": "10",
+                                    "left": "10",
+                                    "isLinked": true
+                                },
+                                "title_color": "#311200",
+                                "title_typography_font_size": {
+                                    "unit": "rem",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "box_border_radius": {
+                                    "unit": "px",
+                                    "size": 10,
+                                    "sizes": []
+                                },
+                                "box_padding": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "10",
+                                    "bottom": "30",
+                                    "left": "10",
+                                    "isLinked": false
+                                },
+                                "box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 10,
+                                    "spread": 0,
+                                    "color": ""
+                                },
+                                "pagination_link_color": "#FFFFFF",
+                                "pagination_link_bg_color": "#BFB9B9",
+                                "pagination_link_color_hover": "#FFFFFF",
+                                "pagination_link_bg_color_hover": "rgba(255, 98, 118, 0.99)",
+                                "pagination_link_color_active": "#FFFFFF",
+                                "pagination_link_bg_color_active": "#FF6276",
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "pagination_spacing": {
+                                    "unit": "px",
+                                    "size": 45,
+                                    "sizes": []
+                                },
+                                "show_pagination_border": "",
+                                "pagination_padding": {
+                                    "unit": "px",
+                                    "size": 10,
+                                    "sizes": []
+                                },
+                                "row_gap": {
+                                    "unit": "px",
+                                    "size": 30,
+                                    "sizes": []
+                                },
+                                "box_padding_tablet": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "10",
+                                    "bottom": "10",
+                                    "left": "10",
+                                    "isLinked": true
+                                },
+                                "button_text_padding": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "20",
+                                    "bottom": "8",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "button_typography_typography": "globals\/typography?id=746d048",
+                                    "button_background_color": "globals\/colors?id=accent",
+                                    "button_hover_background_color": "globals\/colors?id=53b616a",
+                                    "button_text_color": "globals\/colors?id=d944c52",
+                                    "title_color": "globals\/colors?id=primary",
+                                    "price_color": "globals\/colors?id=primary",
+                                    "box_border_color": "globals\/colors?id=primary"
+                                },
+                                "price_color": "#311200",
+                                "button_text_color": "#FFFFFF",
+                                "button_typography_typography": "custom",
+                                "button_typography_font_family": "Roboto Condensed",
+                                "button_typography_font_size": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "button_typography_font_size_mobile": {
+                                    "unit": "px",
+                                    "size": 10,
+                                    "sizes": []
+                                },
+                                "button_typography_font_weight": "400",
+                                "button_typography_text_transform": "uppercase",
+                                "button_hover_background_color": "#DD5D22",
+                                "products_related_products_title_text": "Related Products",
+                                "products_upsells_title_text": "You may also like...",
+                                "products_cross_sells_title_text": "You may be interested in..."
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "woocommerce-products",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "508b4372",
+            "settings": {
+                "content_position": "middle",
+                "structure": "33",
+                "background_background": "gradient",
+                "background_color_stop": {
+                    "unit": "%",
+                    "size": 50,
+                    "sizes": []
+                },
+                "background_color_b_stop": {
+                    "unit": "%",
+                    "size": 0,
+                    "sizes": []
+                },
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 90,
+                    "sizes": []
+                },
+                "gap": "extended",
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "3",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                },
+                "background_overlay_background": "classic",
+                "background_overlay_image_tablet": {
+                    "url": "",
+                    "id": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_image_mobile": {
+                    "url": "https:\/\/archivo.pandastock.net\/wp-content\/uploads\/2021\/12\/bg-square.jpg",
+                    "id": 2452,
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=9d6433f",
+                    "background_color_b": "globals\/colors?id=accent"
+                }
+            },
+            "elements": [
+                {
+                    "id": "5ae47736",
+                    "settings": {
+                        "_column_size": 25,
+                        "_inline_size": 30,
+                        "_inline_size_tablet": 33
+                    },
+                    "elements": [
+                        {
+                            "id": "297fe847",
+                            "settings": {
+                                "title": "Sunpatch",
+                                "header_size": "h4",
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "_element_custom_width_tablet": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "align_mobile": "center",
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=746d048",
+                                    "title_color": "globals\/colors?id=text"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "15e62ec",
+                            "settings": {
+                                "title": "Skincare Archivo Bundle",
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "_element_custom_width_tablet": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "typography_typography": ""
+                                },
+                                "align_mobile": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "142a4df3",
+                            "settings": {
+                                "text": "Shop Now",
+                                "align_mobile": "center",
+                                "hide_mobile": "hidden-mobile"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "390670e1",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 45,
+                        "_inline_size_tablet": 40
+                    },
+                    "elements": [
+                        {
+                            "id": "24d814f9",
+                            "settings": {
+                                "image": {
+                                    "id": 113,
+                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/Sunscreen-pack-mockup.png",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "image_size": "full",
+                                "_z_index": 11,
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "motion_fx_motion_fx_mouse": "yes",
+                                "motion_fx_mouseTrack_effect": "yes",
+                                "motion_fx_mouseTrack_speed": {
+                                    "unit": "px",
+                                    "size": 0.2,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "%",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "_margin_tablet": {
+                                    "unit": "%",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "_margin_mobile": {
+                                    "unit": "%",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "1b49e309",
+                    "settings": {
+                        "_column_size": 25,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "5f2026c9",
+                            "settings": {
+                                "title": "Designed to deeply nourish, balance, revitalize, and cultivate vibrancy in all skin",
+                                "typography_line_height": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "header_size": "h5",
+                                "typography_line_height_tablet": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "typography_line_height_mobile": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "align_mobile": "center",
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=primary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "5ea640cb",
+                            "settings": {
+                                "text": "Shop Now",
+                                "align_mobile": "center",
+                                "hide_desktop": "hidden-desktop",
+                                "hide_tablet": "hidden-tablet"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7d7a7527",
+                            "settings": {
+                                "text": "SKINCARE MADE KOREA - SKINCARE MADE KOREA - SKINCARE MADE KOREA",
+                                "path": "circle",
+                                "align": "center",
+                                "size": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "eael_tooltip_section_content": "I am a tooltip",
+                                "eael_ext_content_protection_password_placeholder": "Enter Password",
+                                "eael_ext_content_protection_password_submit_btn_txt": "Submit",
+                                "eael_ext_content_protection_password_incorrect_message": "Password does not match.",
+                                "_element_width": "initial",
+                                "_offset_x_end": {
+                                    "size": -72,
+                                    "unit": "%"
+                                },
+                                "_offset_orientation_v": "end",
+                                "_offset_x_end_tablet": {
+                                    "unit": "px",
+                                    "size": -150,
+                                    "sizes": []
+                                },
+                                "_offset_x_end_mobile": {
+                                    "unit": "px",
+                                    "size": -150,
+                                    "sizes": []
+                                },
+                                "_offset_y_end_tablet": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "size_mobile": {
+                                    "unit": "px",
+                                    "size": 350,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "%",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "_margin_tablet": {
+                                    "unit": "%",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "_margin_mobile": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 60,
+                                    "sizes": []
+                                },
+                                "_offset_y_end": {
+                                    "size": 11,
+                                    "unit": "%"
+                                },
+                                "_offset_y_end_mobile": {
+                                    "unit": "px",
+                                    "size": 230,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "text_typography_typography": "",
+                                    "text_color_normal": "globals\/colors?id=d944c52"
+                                },
+                                "_z_index": 11,
+                                "_position": "absolute",
+                                "_offset_x": {
+                                    "unit": "px",
+                                    "size": -195,
+                                    "sizes": []
+                                },
+                                "size_tablet": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_offset_x_tablet": {
+                                    "unit": "px",
+                                    "size": -130,
+                                    "sizes": []
+                                },
+                                "text_typography_font_size": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "start_point": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": 30,
+                                    "sizes": []
+                                },
+                                "_offset_x_mobile": {
+                                    "unit": "px",
+                                    "size": 200,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-path",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "template": "elementor_header_footer"
+    }
+}

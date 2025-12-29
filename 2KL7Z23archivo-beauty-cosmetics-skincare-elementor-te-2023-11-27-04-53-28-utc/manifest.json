@@ -1,0 +1,679 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Archivo - Beauty Cosmetics & Skincare",
+    "page_builder": "elementor",
+    "kit_version": "1.1.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "http:\/\/archivo.halodemo.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home 1",
+            "screenshot": "screenshots\/home-1.jpg",
+            "source": "templates\/home-1.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/template-kit\/home-1\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home 2",
+            "screenshot": "screenshots\/home-2.jpg",
+            "source": "templates\/home-2.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/template-kit\/home-2\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home 3",
+            "screenshot": "screenshots\/home-3.jpg",
+            "source": "templates\/home-3.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/template-kit\/home-3\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Popup",
+            "screenshot": "screenshots\/popup.jpg",
+            "source": "templates\/popup.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=popup",
+            "type": "popup",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-popup",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "popup",
+                "elementor_pro_conditions": [
+                    "include\/singular\/front_page"
+                ],
+                "additional_template_information": [
+                    "This is a \"Popup\" template for Elementor Pro.",
+                    "This template will display on: Front Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Shop Page",
+            "screenshot": "screenshots\/shop-page.jpg",
+            "source": "templates\/shop-page.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=shop-page",
+            "type": "product-archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product-archive",
+                "elementor_pro_conditions": [
+                    "include\/product_archive\/shop_page"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product Archive\" template for Elementor Pro.",
+                    "This template will display on: Shop Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Product Page",
+            "screenshot": "screenshots\/single-product-page.jpg",
+            "source": "templates\/single-product-page.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=single-product-page",
+            "type": "product",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product",
+                "elementor_pro_conditions": [
+                    "include\/product"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product\" template for Elementor Pro.",
+                    "This template will display on: Products."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post Page",
+            "screenshot": "screenshots\/single-post-page.jpg",
+            "source": "templates\/single-post-page.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=single-post-page",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive\/post_archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: Posts Archive."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Offcanvas",
+            "screenshot": "screenshots\/offcanvas.jpg",
+            "source": "templates\/offcanvas.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=offcanvas",
+            "type": "popup",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "popup",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Popup\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Error 404",
+            "screenshot": "screenshots\/error-404.jpg",
+            "source": "templates\/error-404.json",
+            "preview_url": "http:\/\/archivo.halodemo.com\/?elementor_library=error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor Pro",
+            "version": "3.8.1",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.8.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.7.4",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "WooCommerce",
+            "version": "7.1.0",
+            "file": "woocommerce\/woocommerce.php",
+            "author": "Automattic"
+        }
+    ],
+    "images": [
+        {
+            "filename": "make-up-e1668423964576.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/make-up-e1668423964576-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-1.json",
+                    "name": "Home 1"
+                }
+            ],
+            "filesize": 76476,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/make-up-DSEXZS2"
+        },
+        {
+            "filename": "top-view-of-skin-and-body-care-treatment-products-face-brush-comb-essential-oil-sponges-e1668423962801.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/top-view-of-skin-and-body-care-treatment-products-face-brush-comb-essential-oil-sponges-e1668423962801-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-1.json",
+                    "name": "Home 1"
+                }
+            ],
+            "filesize": 169945,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/top-view-of-skin-and-body-care-treatment-products--HZZU4P3"
+        },
+        {
+            "filename": "female-hands-with-moisturizing-cream-beauty-and-skin-care-e1668423716808.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/female-hands-with-moisturizing-cream-beauty-and-skin-care-e1668423716808-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-1.json",
+                    "name": "Home 1"
+                }
+            ],
+            "filesize": 76154,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/female-hands-with-moisturizing-cream-beauty-and-sk-CZ3F3NS"
+        },
+        {
+            "filename": "Sunscreen-pack-mockup.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/Sunscreen-pack-mockup.png",
+            "templates": [
+                {
+                    "source": "templates\/home-1.json",
+                    "name": "Home 1"
+                },
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                },
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 215404,
+            "dimensions": [
+                1000,
+                1350
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/sunscreen-mockup-9TKBKDV"
+        },
+        {
+            "filename": "skincare.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/skincare.png",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 14586,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "make-up.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/make-up.png",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 34280,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "lipstick.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/lipstick.png",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 5959,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "parfume.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/parfume.png",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 19595,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "eco-friendly-zero-waste-face-care-accessories-in-a-linen-reusable-bag-top-view-e1668423954363.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/eco-friendly-zero-waste-face-care-accessories-in-a-linen-reusable-bag-top-view-e1668423954363-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 190881,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/eco-friendly-zero-waste-face-care-accessories-in-a-QLKWF5U"
+        },
+        {
+            "filename": "skin-care-flat-lay-with-open-generic-cream-jar-with-cherries-and-red-flowers-on-green-background-e1668423949746.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/skin-care-flat-lay-with-open-generic-cream-jar-with-cherries-and-red-flowers-on-green-background-e1668423949746-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                }
+            ],
+            "filesize": 161952,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/skin-care-flat-lay-with-open-generic-cream-jar-wit-5NEBZY9"
+        },
+        {
+            "filename": "dry-lavender-flowers-and-lavender-aromatic-sea-salt-with-candle-natural-skin-care-spa--e1668423719602.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/dry-lavender-flowers-and-lavender-aromatic-sea-salt-with-candle-natural-skin-care-spa--e1668423719602-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-2.json",
+                    "name": "Home 2"
+                },
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 178550,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/dry-lavender-flowers-and-lavender-aromatic-sea-sal-PSJ6ZXQ"
+        },
+        {
+            "filename": "serum-with-herbal-extracts-for-skincare-flat-lay-minimalism-e1668423723315.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/serum-with-herbal-extracts-for-skincare-flat-lay-minimalism-e1668423723315-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 84527,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/serum-with-herbal-extracts-for-skincare-flat-lay-m-JQN9CAP"
+        },
+        {
+            "filename": "natural-cosmetics-with-aloe-vera-on-podiums-1-e1668423957712.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/natural-cosmetics-with-aloe-vera-on-podiums-1-e1668423957712-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 73763,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/natural-cosmetics-with-aloe-vera-on-podiums-NV9NV5L"
+        },
+        {
+            "filename": "leave.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/11\/leave.png",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 20413,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "moisturizing.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/11\/moisturizing.png",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 23624,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "anti-aging.png",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/11\/anti-aging.png",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                }
+            ],
+            "filesize": 11783,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "skincare-product-with-natural-leaves-and-tree-bark-.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/11\/skincare-product-with-natural-leaves-and-tree-bark--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-3.json",
+                    "name": "Home 3"
+                },
+                {
+                    "source": "templates\/shop-page.json",
+                    "name": "Shop Page"
+                }
+            ],
+            "filesize": 165708,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MRD9YVN"
+        },
+        {
+            "filename": "portrait-of-young-beautiful-woman-against-flying-fabric-beauty-e1668423724273.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/portrait-of-young-beautiful-woman-against-flying-fabric-beauty-e1668423724273-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 67475,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-young-beautiful-woman-against-flying-f-P4XGKXB"
+        },
+        {
+            "filename": "makeup-e1668423952562.jpg",
+            "thumbnail_url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/11\/makeup-e1668423952562-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/popup.json",
+                    "name": "Popup"
+                }
+            ],
+            "filesize": 108586,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P8JRKPW"
+        }
+    ]
+}

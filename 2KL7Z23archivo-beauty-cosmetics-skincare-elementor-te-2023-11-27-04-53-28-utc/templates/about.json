@@ -1,0 +1,283 @@
+{
+    "version": "0.4",
+    "title": "About",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "8f8a560",
+            "settings": {
+                "background_background": "classic",
+                "background_color": "#F9F3EA",
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "0",
+                    "bottom": "5",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                }
+            },
+            "elements": [
+                {
+                    "id": "76d02b19",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "background_background": "classic"
+                    },
+                    "elements": [
+                        {
+                            "id": "3baf96c",
+                            "settings": {
+                                "__dynamic__": {
+                                    "title": "[elementor-tag id=\"\" name=\"archive-title\" settings=\"%7B%22include_context%22%3A%22%22%7D\"]"
+                                },
+                                "title": "Add Your Heading Text Here",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "theme-archive-title",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "6765f0ab",
+                            "settings": {
+                                "alignment": "center",
+                                "__globals__": {
+                                    "text_color": "globals\/colors?id=primary",
+                                    "link_color": "globals\/colors?id=text"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "woocommerce-breadcrumb",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "63ebf91b",
+            "settings": {
+                "content_width": {
+                    "unit": "px",
+                    "size": 700,
+                    "sizes": []
+                },
+                "gap": "wide",
+                "padding": {
+                    "unit": "em",
+                    "top": "4",
+                    "right": "0",
+                    "bottom": "4",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "",
+                    "right": "",
+                    "bottom": "",
+                    "left": "",
+                    "isLinked": true
+                }
+            },
+            "elements": [
+                {
+                    "id": "20ea885",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "3e97a630",
+                            "settings": {
+                                "title": "Values",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "61ae69ef",
+                            "settings": {
+                                "editor": "<p>Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service. Descriptive paragraph that tells clients lorem ipsum dolor tempor appareat.<\/p><p>Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service mediocritatem.<\/p>",
+                                "align": "center",
+                                "__globals__": {
+                                    "text_color": ""
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "2a35245"
+                                    }
+                                ]
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "385aeef6",
+                            "settings": {
+                                "image": {
+                                    "id": 108,
+                                    "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/portrait-of-young-beautiful-woman-against-flying-fabric-beauty.jpg",
+                                    "alt": "Portrait of young beautiful woman against flying fabric. Beauty",
+                                    "source": "library"
+                                },
+                                "image_size": "full"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "4af0d320",
+                            "settings": {
+                                "ekit_tab_fill_full_width": "yes",
+                                "ekit_tab_header_wraper_position": "center",
+                                "ekit_tab_items": [
+                                    {
+                                        "ekit_tab_title": "Vision",
+                                        "ekit_tab_content": "<p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service.<\/p><p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service<\/p>",
+                                        "_id": "59ebc14",
+                                        "ekit_tab_title_icon_type": "none",
+                                        "ekit_tab_title_icons": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "ekit_tab_title_image": {
+                                            "id": 29,
+                                            "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/placeholder-2.png"
+                                        }
+                                    },
+                                    {
+                                        "ekit_tab_title": "Mission",
+                                        "ekit_tab_content": "<p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service.<\/p><p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service<\/p>",
+                                        "ekit_tab_title_icon_type": "none",
+                                        "ekit_tab_title_icons": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "_id": "b8ae6a9",
+                                        "ekit_tab_title_image": {
+                                            "id": 29,
+                                            "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/placeholder-2.png"
+                                        }
+                                    },
+                                    {
+                                        "ekit_tab_title": "Our History",
+                                        "ekit_tab_content": "<p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service.<\/p><p style=\"text-align: center;\">Descriptive paragraph that tells clients lorem ipsum dolor mediocritatem maiestatis tempor appareat epicurei voluptatibus usuanomittam this paragraph is also for those who are looking out for a reliable service<\/p>",
+                                        "ekit_tab_title_icon_type": "none",
+                                        "ekit_tab_title_icons": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "_id": "e27f683",
+                                        "ekit_tab_title_image": {
+                                            "id": 29,
+                                            "url": "http:\/\/archivo.halodemo.com\/wp-content\/uploads\/2022\/06\/placeholder-2.png"
+                                        }
+                                    }
+                                ],
+                                "ekit_tab_nav_header_padding": {
+                                    "unit": "px",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "ekit_tab_nav_header_margin": {
+                                    "unit": "px",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "ekit_tab_nav_padding": {
+                                    "unit": "px",
+                                    "top": "",
+                                    "right": "",
+                                    "bottom": "",
+                                    "left": "",
+                                    "isLinked": true
+                                },
+                                "ekit_tab_title_color": "#000000",
+                                "ekit_tab_title_active_background_group_background": "classic",
+                                "ekit_tab_nav_item_border_radious": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "5",
+                                    "bottom": "5",
+                                    "left": "5",
+                                    "isLinked": true
+                                },
+                                "ekit_tab_body_color": "",
+                                "__globals__": {
+                                    "ekit_tab_title_border_group_color": "globals\/colors?id=c720d8e",
+                                    "ekit_tab_title_active_background_group_color": "globals\/colors?id=accent",
+                                    "ekit_tab_active_title_color": "globals\/colors?id=d944c52"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-simple-tab",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_header_footer"
+    }
+}
